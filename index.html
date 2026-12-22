@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10151d">
+  <meta name="description" content="Biblioteca digital de partituras de Orquestra Eben Ezer">
+  <title>Orquestra Eben Ezer · Biblioteca musical</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">𝄞</span><span><b>ORQUESTRA</b><small>EBEN EZER</small></span></a>
+      <p class="nav-caption">MENÚ PRINCIPAL</p>
+      <nav>
+        <a class="nav-link active" href="#biblioteca">▦ <span>Biblioteca</span></a>
+        <a class="nav-link" href="#subir">↑ <span>Subir partituras</span></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="drive-status"><span>☁</span><div><b>Google Drive</b><small>Conexión pendiente</small></div><i></i></div>
+        <div class="user-chip"><span class="avatar">OE</span><div><b>Orquestra Eben Ezer</b><small>Panel de gestión</small></div></div>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><button class="menu-button" id="menuButton" aria-label="Abrir menú">☰</button><span>ORQUESTRA EBEN EZER <span class="muted">/ Biblioteca</span></span><span class="top-pill">PORTAL MUSICAL</span></header>
+      <section class="hero">
+        <div><p class="eyebrow">BIBLIOTECA MUSICAL</p><h1>Toda la música.<br><em>En su lugar.</em></h1><p class="hero-text">Organiza las obras, encuentra cada particella y prepara los ensayos desde un único espacio.</p></div>
+        <div class="hero-note" aria-hidden="true">𝄞<span>♫</span></div>
+      </section>
+      <section class="stats">
+        <article><span>OBRAS</span><b id="worksCount">0</b><small>En la biblioteca</small></article>
+        <article><span>ARCHIVOS</span><b id="filesCount">0</b><small>Partituras añadidas en esta sesión</small></article>
+        <article><span>ALMACENAMIENTO</span><b>Drive</b><small>Conexión por configurar</small></article>
+      </section>
+      <section class="upload-section" id="subir">
+        <div class="section-title"><div><p class="eyebrow">ADMINISTRACIÓN</p><h2>Añadir partituras</h2><p>Selecciona varios PDF a la vez. Después podrás asignar cada archivo a una obra e instrumento.</p></div></div>
+        <label class="dropzone" id="dropzone" for="fileInput">
+          <span class="upload-icon">↑</span><strong>Arrastra aquí tus partituras</strong><span>o pulsa para seleccionar varios archivos PDF</span><small>Los archivos se muestran en esta sesión; todavía no se guardan en Drive.</small>
+          <input id="fileInput" type="file" accept="application/pdf,.pdf" multiple hidden>
+        </label>
+        <div class="upload-list" id="uploadList" aria-live="polite"></div>
+      </section>
+      <section class="library-section" id="biblioteca">
+        <div class="section-title library-heading"><div><p class="eyebrow">REPERTORIO</p><h2>Biblioteca de obras</h2><p>Busca y filtra las partituras que hayas añadido.</p></div></div>
+        <div class="toolbar"><input id="searchInput" type="search" placeholder="Buscar obra, instrumento o archivo…"><select id="instrumentFilter"><option value="">Todos los instrumentos</option><option>Partitura general</option><option>Violín I</option><option>Violín II</option><option>Viola</option><option>Violonchelo</option><option>Contrabajo</option><option>Flauta</option><option>Oboe</option><option>Clarinete</option><option>Fagot</option><option>Trompeta</option><option>Trompa</option><option>Trombón</option><option>Bombardino</option><option>Tuba</option><option>Percusión</option><option>Otro</option></select></div>
+        <div class="library-list" id="libraryList"><div class="empty-state"><span>♫</span><h3>Tu biblioteca empieza aquí</h3><p>Añade partituras para comenzar a organizarlas.</p></div></div>
+      </section>
+      <footer>© 2026 Orquestra Eben Ezer <span>Biblioteca musical</span></footer>
+    </main>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>
